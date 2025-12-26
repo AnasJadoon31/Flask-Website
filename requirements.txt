@@ -216,7 +216,7 @@ ply==3.11
 prometheus-client==0.14.1
 prompt-toolkit==3.0.43
 Protego==0.1.16
-protobuf==4.25.3
+protobuf==4.25.8
 psutil==5.9.0
 ptyprocess==0.7.0
 pure-eval==0.2.2
